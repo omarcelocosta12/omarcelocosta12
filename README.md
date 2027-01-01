@@ -12,10 +12,19 @@ RPG 3D que se joga no browser, sem instalar nada. Eu defino as regras, divido o 
 
 **[Jogar](https://crownofash.app)** (num computador, com rato e teclado) · [Ver o repositório](https://github.com/omarcelocosta12/crown-of-ash)
 
+## Infinity Monitor
+
+<a href="https://omarcelocosta12.github.io/InfinityMonitor/"><img src="https://raw.githubusercontent.com/omarcelocosta12/InfinityMonitor/main/docs/images/overview.webp" width="100%" alt="Infinity Monitor: o menu da app no Mac, com o que resta da semana em cada serviço de IA"></a>
+
+App para a barra de menus do Mac que mostra quanto resta dos limites do Claude, Gemini, ElevenLabs e outros serviços de IA. Não lê cookies nem sessões, e não recolhe dados de utilização. Eu decido o que a app faz e testo-a; a IA programa. Feita em Swift e SwiftUI, com código aberto.
+
+**[Ver a página](https://omarcelocosta12.github.io/InfinityMonitor/)** · [Instalar a partir do repositório](https://github.com/omarcelocosta12/InfinityMonitor) (macOS 15 ou mais recente)
+
 ## Outros projetos
 
 | Projeto | O que faz | Feito com |
 |:--|:--|:--|
+| [**Ringmourn**](https://github.com/omarcelocosta12/ringmourn)<br><sub>protótipo jogável, em desenvolvimento</sub> | RPG de fantasia na terceira pessoa, para um jogador, com missões, masmorra e cinco classes | Godot, GDScript, Blender |
 | [**MNEME**](https://github.com/omarcelocosta12/Projeto_Recuperacao_IPCA) | Recupera ficheiros apagados a partir de uma cópia do disco, sem mexer no original | Python |
 | [**NEXUS Engine**](https://www.marcelocosta.me/projetos#nexus-engine) | Questionário que escolhe a pergunta mais útil a seguir e simula a probabilidade de atingir uma meta | Python, FastAPI |
 | [**ONEIROS**](https://www.marcelocosta.me/projetos#oneiros) | Gere um acervo de textos e mostra só o que a licença de cada um permite | FastAPI, PostgreSQL, Next.js |
@@ -24,7 +33,7 @@ RPG 3D que se joga no browser, sem instalar nada. Eu defino as regras, divido o 
 
 ## Ferramentas
 
-- **Código:** Python, JavaScript, FastAPI, Three.js, Next.js, PostgreSQL
+- **Código:** Python, JavaScript, Swift, GDScript, FastAPI, Three.js, Godot, Next.js, PostgreSQL
 - **Design e prototipagem:** Figma, Blender, Lovable, Google AI Studio
 - **Infraestrutura e laboratório:** Cloudflare Workers, Linux, Windows e macOS, máquinas virtuais em UTM
 
