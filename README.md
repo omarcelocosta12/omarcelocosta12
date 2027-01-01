@@ -8,7 +8,7 @@ Sou o Marcelo, estudante de Segurança e Proteção de Dados na UPCA. Construo f
 
 <a href="https://crownofash.app"><img src="https://raw.githubusercontent.com/omarcelocosta12/crown-of-ash/main/media/gallop.jpg" width="100%" alt="Crown of Ash: um cavaleiro atravessa Goldenvale"></a>
 
-RPG 3D que se joga no browser, sem instalar nada. Eu defino as regras, divido o trabalho em fases e testo; a IA programa e modela. Feito com JavaScript e Three.js, sem motor de jogo.
+RPG 3D que se joga no browser, sem instalar nada. Eu defino as regras, divido o trabalho em fases e testo. Feito com JavaScript e Three.js, sem motor de jogo.
 
 **[Jogar](https://crownofash.app)** (num computador, com rato e teclado) · [Ver o repositório](https://github.com/omarcelocosta12/crown-of-ash)
 
@@ -16,7 +16,7 @@ RPG 3D que se joga no browser, sem instalar nada. Eu defino as regras, divido o 
 
 <a href="https://omarcelocosta12.github.io/InfinityMonitor/"><img src="https://raw.githubusercontent.com/omarcelocosta12/InfinityMonitor/main/docs/images/overview.webp" width="100%" alt="Infinity Monitor: o menu da app no Mac, com o que resta da semana em cada serviço de IA"></a>
 
-App para a barra de menus do Mac que mostra quanto resta dos limites do Claude, Gemini, ElevenLabs e outros serviços de IA. Não lê cookies nem sessões, e não recolhe dados de utilização. Eu decido o que a app faz e testo-a; a IA programa. Feita em Swift e SwiftUI, com código aberto.
+App para a barra de menus do Mac que mostra quanto resta dos limites do Claude, Gemini, ElevenLabs e outros serviços de IA. Não lê cookies nem sessões, e não recolhe dados de utilização. Feita em Swift e SwiftUI, com código aberto.
 
 **[Ver a página](https://omarcelocosta12.github.io/InfinityMonitor/)** · [Instalar a partir do repositório](https://github.com/omarcelocosta12/InfinityMonitor) (macOS 15 ou mais recente)
 
