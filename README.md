@@ -30,6 +30,8 @@ App para a barra de menus do Mac que mostra quanto resta dos limites do Claude, 
 | [**ONEIROS**](https://www.marcelocosta.me/projetos#oneiros) | Gere um acervo de textos e mostra só o que a licença de cada um permite | FastAPI, PostgreSQL, Next.js |
 | [**LETHE**](https://www.marcelocosta.me/projetos#lethe)<br><sub>em desenvolvimento</sub> | Troca dados pessoais em CSV por pseudónimos e mede o risco de reidentificação | Python |
 | [**ARGOS**](https://www.marcelocosta.me/projetos#argos)<br><sub>em desenvolvimento</sub> | Verifica que cookies e terceiros um site carrega antes do consentimento | Python, Playwright |
+| **nis2kit**<br><sub>em desenvolvimento</sub> | Ajuda consultores a perceber onde uma entidade portuguesa está na preparação para o NIS2, antes de uma auditoria | Código privado |
+| **Business Manager**<br><sub>em desenvolvimento, nome provisório</sub> | Gere clientes, orçamentos e tarefas de pequenas e médias empresas portuguesas | Código privado |
 
 ## Ferramentas
 
